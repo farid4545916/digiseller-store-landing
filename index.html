@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Digital Store — Instant Access &amp; Gaming Packs</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --card: #ffffff;
+      --soft-surface: #faf8f5;
+      --text: #1e1b18;
+      --muted: #686058;
+      --accent: #1f6feb;
+      --accent-hover: #1756be;
+      --accent-soft: #eaf2fe;
+      --badge-soft: #e8f5e9;
+      --badge-text: #1b5e20;
+      --border: #e6dfd5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      line-height: 1.55;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 520px;
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 26px;
+      box-shadow: 0 18px 40px rgba(30, 27, 24, 0.06);
+    }
+
+    .top-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--badge-text);
+      background-color: var(--badge-soft);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 25px;
+      line-height: 1.25;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+
+    .features {
+      background-color: var(--soft-surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 20px;
+    }
+
+    .features-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .features ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .check {
+      color: var(--accent);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .spec-item {
+      background-color: var(--accent-soft);
+      border-radius: 12px;
+      padding: 10px 8px;
+      text-align: center;
+    }
+
+    .spec-item strong {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .spec-item span {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .btn-primary {
+      width: 100%;
+      padding: 15px 20px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+      background-color: var(--accent);
+      border: none;
+      border-radius: 14px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-primary:active:not(:disabled) {
+      transform: scale(0.99);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.8;
+      cursor: not-allowed;
+    }
+
+    .btn-subtext {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      margin-top: 4px;
+      opacity: 0.95;
+    }
+
+    .legal {
+      margin-top: 18px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .legal a {
+      color: var(--muted);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="top-pill">Digital Store · Direct Access</div>
+    <h1>Featured Digital Packs &amp; Store Offers</h1>
+    <p class="subtitle">
+      Browse available digital offers, gaming packs, and store listings with quick access in a new tab.
+    </p>
+
+    <div class="features">
+      <div class="features-title">What you get</div>
+      <ul>
+        <li><span class="check">&#10003;</span><span>Direct access to available store listings and offers</span></li>
+        <li><span class="check">&#10003;</span><span>Clear product details before proceeding to checkout</span></li>
+        <li><span class="check">&#10003;</span><span>Opens in a new tab automatically after a 10-second ad step</span></li>
+      </ul>
+    </div>
+
+    <div class="specs">
+      <div class="spec-item">
+        <strong>Digital</strong>
+        <span>Storefront</span>
+      </div>
+      <div class="spec-item">
+        <strong>New Tab</strong>
+        <span>Auto Open</span>
+      </div>
+      <div class="spec-item">
+        <strong>10s Ad</strong>
+        <span>Sponsor Step</span>
+      </div>
+    </div>
+
+    <button type="button" id="open-shop-btn" class="btn-primary">
+      <span>Open Store Offer</span>
+      <span id="btn-subtext" class="btn-subtext">After 10 seconds, the store opens in a new page.</span>
+    </button>
+
+    <p class="legal">
+      By continuing, you agree to our <a href="#terms" onclick="return false;">Terms</a> and <a href="#privacy" onclick="return false;">Privacy Policy</a>.
+    </p>
+  </main>
+
+  <script>
+    (() => {
+      const ADSTERRA_URL = "https://asiafilm.org/4/82322db8b5a5068d7628e07331f807b1";
+      // Remplacez l'URL ci-dessous par le lien PUBLIC de votre boutique ou produit Digiseller
+      const SHOP_PUBLIC_URL = "https://digiseller.com/";
+      const SECONDS = 10;
+
+      const btnEl = document.getElementById("open-shop-btn");
+      const subtextEl = document.getElementById("btn-subtext");
+      let countdownInterval = null;
+      let openTimeout = null;
+
+      btnEl.addEventListener("click", () => {
+        if (countdownInterval) clearInterval(countdownInterval);
+        if (openTimeout) clearTimeout(openTimeout);
+
+        if (ADSTERRA_URL) {
+          window.open(ADSTERRA_URL, "_blank", "noopener,noreferrer");
+        }
+
+        let remaining = SECONDS;
+        btnEl.disabled = true;
+        subtextEl.textContent = `After ${remaining} seconds, the store opens in a new page.`;
+
+        countdownInterval = setInterval(() => {
+          remaining -= 1;
+          if (remaining > 0) {
+            subtextEl.textContent = `After ${remaining} seconds, the store opens in a new page.`;
+          } else {
+            clearInterval(countdownInterval);
+            subtextEl.textContent = "Opening the store in a new page...";
+          }
+        }, 1000);
+
+        openTimeout = setTimeout(() => {
+          btnEl.disabled = false;
+          subtextEl.textContent = "After 10 seconds, the store opens in a new page.";
+          window.open(SHOP_PUBLIC_URL, "_blank", "noopener,noreferrer");
+        }, SECONDS * 1000);
+      });
+    })();
+  </script>
+</body>
+</html>
